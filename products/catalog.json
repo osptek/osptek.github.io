@@ -1,6 +1,6 @@
 {
   "generated_from": "github:versions/*/osptek.yml",
-  "count": 182,
+  "count": 183,
   "repos": 94,
   "items": [
     {
@@ -1161,6 +1161,22 @@
       "active_area": "Φ45.68 mm",
       "shape": "round",
       "url": "https://github.com/osptek/display-tft-1.8inch-360x360/tree/main/versions/YDP180B007-V3"
+    },
+    {
+      "id": "YDP180BT007-V3",
+      "repo": "display-tft-1.8inch-360x360",
+      "panel": "tft",
+      "size": "1.8",
+      "resolution": "360x360",
+      "interfaces": [
+        "qspi"
+      ],
+      "driver": "JD9855A",
+      "touch": "",
+      "outline": "55.80 x 55.80 x 4.35 mm",
+      "active_area": "Φ45.68 mm",
+      "shape": "round",
+      "url": "https://github.com/osptek/display-tft-1.8inch-360x360/tree/main/versions/YDP180BT007-V3"
     },
     {
       "id": "YDP180BT008-V10",
