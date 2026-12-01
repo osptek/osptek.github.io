@@ -1,6 +1,6 @@
 {
   "generated_from": "github:versions/*/osptek.yml",
-  "count": 183,
+  "count": 184,
   "repos": 94,
   "items": [
     {
@@ -2391,6 +2391,22 @@
       "active_area": "71.86 x 70.18 mm",
       "shape": "rect",
       "url": "https://github.com/osptek/display-tft-3.95inch-480x480/tree/main/versions/YDP395BT009-V1"
+    },
+    {
+      "id": "YDP395BT010-V1",
+      "repo": "display-tft-3.95inch-480x480",
+      "panel": "tft",
+      "size": "3.95",
+      "resolution": "480x480",
+      "interfaces": [
+        "rgb"
+      ],
+      "driver": "ST7701S",
+      "touch": "FT6336U",
+      "outline": "83.85 x 83.85 x 3.32 mm",
+      "active_area": "71.86 x 70.18 mm",
+      "shape": "rect",
+      "url": "https://github.com/osptek/display-tft-3.95inch-480x480/tree/main/versions/YDP395BT010-V1"
     },
     {
       "id": "YDP397B001-V1",
