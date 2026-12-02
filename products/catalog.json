@@ -1916,8 +1916,8 @@
       ],
       "driver": "ST7305",
       "touch": "",
-      "outline": "31.1 x 70.95 x 0.8 mm",
-      "active_area": "29.1 x 66.85 mm",
+      "outline": "",
+      "active_area": "29.10 x 66.85 mm",
       "shape": "rect",
       "url": "https://github.com/osptek/display-rlcd-2.9inch-168x384/tree/main/versions/YDP290H004-V3"
     },
