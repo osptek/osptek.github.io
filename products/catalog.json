@@ -1,6 +1,6 @@
 {
   "generated_from": "github:versions/*/osptek.yml",
-  "count": 184,
+  "count": 186,
   "repos": 94,
   "items": [
     {
@@ -775,6 +775,22 @@
       "url": "https://github.com/osptek/display-epd-1.54inch-240x240/tree/main/versions/EPD0154A10A3"
     },
     {
+      "id": "EPD0154A10A3-P9",
+      "repo": "display-epd-1.54inch-240x240",
+      "panel": "epd",
+      "size": "1.54",
+      "resolution": "240x240",
+      "interfaces": [
+        "spi"
+      ],
+      "driver": "",
+      "touch": "",
+      "outline": "32.2 x 43.5 x 1.73 mm",
+      "active_area": "27 x 27 mm",
+      "shape": "rect",
+      "url": "https://github.com/osptek/display-epd-1.54inch-240x240/tree/main/versions/EPD0154A10A3-P9"
+    },
+    {
       "id": "ODM154-12864W001-P7",
       "repo": "display-oled-1.54inch-128x64",
       "panel": "oled",
@@ -807,6 +823,22 @@
       "active_area": "35.052 x 17.516 mm",
       "shape": "rect",
       "url": "https://github.com/osptek/display-oled-1.54inch-128x64/tree/main/versions/OED154-12864W002-C24"
+    },
+    {
+      "id": "YDP154B001-V1",
+      "repo": "display-tft-1.54inch-240x240",
+      "panel": "tft",
+      "size": "1.54",
+      "resolution": "240x240",
+      "interfaces": [
+        "spi"
+      ],
+      "driver": "ST7789P3",
+      "touch": "",
+      "outline": "31.52 x 33.72 x 1.96 mm",
+      "active_area": "27.72 x 27.72 mm",
+      "shape": "rect",
+      "url": "https://github.com/osptek/display-tft-1.54inch-240x240/tree/main/versions/YDP154B001-V1"
     },
     {
       "id": "YDP154H002-V1",
@@ -2915,8 +2947,8 @@
       "interfaces": [
         "mipi"
       ],
-      "driver": "JD9366",
-      "touch": "JD9366",
+      "driver": "JD9366TC",
+      "touch": "JD9366TC",
       "outline": "148.00 x 235.00 x 3.64 mm",
       "active_area": "135.36 x 216.58 mm",
       "shape": "rect",
