@@ -1,6 +1,6 @@
 {
   "generated_from": "github:versions/*/osptek.yml",
-  "count": 186,
+  "count": 187,
   "repos": 94,
   "items": [
     {
@@ -757,6 +757,22 @@
       "active_area": "27.00 x 27.00 mm",
       "shape": "rect",
       "url": "https://github.com/osptek/display-epd-1.54inch-200x200/tree/main/versions/EPD0154A281A0"
+    },
+    {
+      "id": "EPD0154A281A0-P9",
+      "repo": "display-epd-1.54inch-200x200",
+      "panel": "epd",
+      "size": "1.54",
+      "resolution": "200x200",
+      "interfaces": [
+        "spi"
+      ],
+      "driver": "",
+      "touch": "",
+      "outline": "32.2 x 43.5 x 1.73 mm",
+      "active_area": "27.00 x 27.00 mm",
+      "shape": "rect",
+      "url": "https://github.com/osptek/display-epd-1.54inch-200x200/tree/main/versions/EPD0154A281A0-P9"
     },
     {
       "id": "EPD0154A10A3",
@@ -2107,7 +2123,7 @@
       "size": "3.02",
       "resolution": "170x560",
       "interfaces": [
-        "qspi"
+        "spi"
       ],
       "driver": "AXS15231B",
       "touch": "AXS15231B",
@@ -2725,7 +2741,7 @@
       "driver": "GC9503CV",
       "touch": "",
       "outline": "60.0 x 109.0 x 2.15 mm",
-      "active_area": "55.44 x 98.38 mm",
+      "active_area": "55.44 x 98.64 mm",
       "shape": "rect",
       "url": "https://github.com/osptek/display-tft-4.45inch-480x854/tree/main/versions/YDP445B001-V1"
     },
