@@ -1704,7 +1704,7 @@
         "mipi"
       ],
       "driver": "RM690B0",
-      "touch": "",
+      "touch": "GTW623",
       "outline": "38.72 x 51.56 mm",
       "active_area": "36.72 x 48.96 mm",
       "shape": "rect",
