@@ -1605,7 +1605,7 @@
       "interfaces": [
         "qspi"
       ],
-      "driver": "CO5300AF-51",
+      "driver": "CO5300",
       "touch": "CST820",
       "outline": "37.50 x 46.30 x 2.28 mm",
       "active_area": "33.09 x 40.51 mm",
